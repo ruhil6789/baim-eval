@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+pandas
+pytest
+# Week 1, needs network access to install:
+torch
+transformers
+inspect-ai

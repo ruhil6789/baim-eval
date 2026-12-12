@@ -1,0 +1,43 @@
+
+{
+    "experiment_id": "BBC1-CLASSICAL-001",
+    "dataset": {
+      "name": "ProteinGym",
+      "assay": "BBC1_YEAST_Tsuboyama_2023_1TG0",
+      "protein": "Myosin tail region-interacting protein MTI1",
+      "organism": "Saccharomyces cerevisiae",
+      "total_single_mutants": 1084,
+      "target": "DMS_score"
+    },
+    "split": {
+      "strategy": "position_grouped",
+      "random_seed": 42,
+      "train_size": 745,
+      "validation_size": 171,
+      "test_size": 168,
+      "test_set_used": false
+    },
+    "features": {
+      "position_included": false,
+      "substitution_identity": true,
+      "physicochemical_properties": true
+    },
+    "models": {
+      "ridge": {
+        "alpha": 10.0
+      },
+      "random_forest": {
+        "n_estimators": 300,
+        "max_depth": null,
+        "min_samples_leaf": 3,
+        "random_state": 42
+      }
+    },
+    "evaluation": {
+      "primary_metric": "spearman",
+      "additional_metrics": ["mae", "rmse"],
+      "data_split": "validation"
+    },
+    "status": "initial_validation_baseline"
+  }
+  

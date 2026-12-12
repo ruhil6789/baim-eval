@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.log
+
+# ProteinGym downloaded archive
+data/proteingym/raw/*.zip
+
+# Model weights and caches
+*.safetensors
+*.pt
+*.pth
+
+# ProteinGym datasets — retain locally until redistribution terms are reviewed
+data/proteingym/raw/
+data/proteingym/processed/
+data/proteingym/provisional_candidates.csv
+
+# Synthetic experiment logs and environment snapshots are retained locally for now

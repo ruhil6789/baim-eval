@@ -1,0 +1,82 @@
+{
+  "experiment_id": "BBC1-STAT-001",
+  "bootstrap_method": "position-clustered paired bootstrap",
+  "bootstrap_iterations": 10000,
+  "random_seed": 42,
+  "test_variants": 168,
+  "held_out_positions": 10,
+  "models": {
+    "random_forest": {
+      "observed_spearman": 0.5617987341088306,
+      "bootstrap_median": 0.559121963590036,
+      "ci_95_lower": 0.37275300518963683,
+      "ci_95_upper": 0.7069188544826097,
+      "valid_bootstrap_samples": 10000
+    },
+    "classical_ridge": {
+      "observed_spearman": 0.48163397035754973,
+      "bootstrap_median": 0.49257072353098785,
+      "ci_95_lower": 0.15916547465221723,
+      "ci_95_upper": 0.7075400380917374,
+      "valid_bootstrap_samples": 10000
+    },
+    "esm2_embedding": {
+      "observed_spearman": 0.48856049523944506,
+      "bootstrap_median": 0.4883155181496438,
+      "ci_95_lower": 0.2252920396714198,
+      "ci_95_upper": 0.7098225667051506,
+      "valid_bootstrap_samples": 10000
+    },
+    "esm2_zero_shot": {
+      "observed_spearman": 0.23028583576718079,
+      "bootstrap_median": 0.20796921037136518,
+      "ci_95_lower": -0.12499423740567012,
+      "ci_95_upper": 0.49597629731879583,
+      "valid_bootstrap_samples": 10000
+    }
+  },
+  "paired_comparisons": {
+    "random_forest_minus_esm2_embedding": {
+      "observed_difference": 0.07323823886938557,
+      "bootstrap_median": 0.06750959133979248,
+      "ci_95_lower": -0.12476005669095913,
+      "ci_95_upper": 0.29586733289679085,
+      "valid_bootstrap_samples": 10000
+    },
+    "random_forest_minus_classical_ridge": {
+      "observed_difference": 0.0801647637512809,
+      "bootstrap_median": 0.060078381985635004,
+      "ci_95_lower": -0.042938078778517484,
+      "ci_95_upper": 0.27828095443836753,
+      "valid_bootstrap_samples": 10000
+    },
+    "esm2_embedding_minus_classical_ridge": {
+      "observed_difference": 0.006926524881895324,
+      "bootstrap_median": 0.0029921830797062787,
+      "ci_95_lower": -0.14137703426376966,
+      "ci_95_upper": 0.15856577399620478,
+      "valid_bootstrap_samples": 10000
+    },
+    "esm2_embedding_minus_esm2_zero_shot": {
+      "observed_difference": 0.25827465947226425,
+      "bootstrap_median": 0.27322554494223156,
+      "ci_95_lower": -0.13888994363800572,
+      "ci_95_upper": 0.7112036532122834,
+      "valid_bootstrap_samples": 10000
+    },
+    "classical_ridge_minus_esm2_zero_shot": {
+      "observed_difference": 0.251348134590369,
+      "bootstrap_median": 0.28560432920910495,
+      "ci_95_lower": -0.2127170336524079,
+      "ci_95_upper": 0.7192931415272259,
+      "valid_bootstrap_samples": 10000
+    }
+  },
+  "limitations": [
+    "Only one protein assay was evaluated.",
+    "Only ten mutation positions are held out.",
+    "Cluster bootstrap uncertainty is limited by the small number of positions.",
+    "Confidence intervals are descriptive and do not establish broad generalization.",
+    "No multiple-comparison correction is applied."
+  ]
+}

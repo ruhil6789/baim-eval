@@ -1,0 +1,9 @@
+{
+  "experiment_id": "BBC1-ESM2-ZS-001",
+  "n_test": 168,
+  "target": "DMS_score",
+  "primary_metric": "spearman",
+  "spearman": 0.23028583576718079,
+  "mae": 4.007772062972748,
+  "rmse": 4.292653719710195
+}

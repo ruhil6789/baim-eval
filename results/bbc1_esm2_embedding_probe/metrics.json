@@ -1,0 +1,9 @@
+{
+  "experiment_id": "BBC1-ESM2-EMB-001",
+  "n_train": 745,
+  "n_test": 168,
+  "target": "DMS_score",
+  "spearman": 0.48856049523944506,
+  "mae": 0.83881254022732,
+  "rmse": 1.0908052679351292
+}

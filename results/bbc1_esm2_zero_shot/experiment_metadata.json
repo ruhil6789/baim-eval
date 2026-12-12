@@ -1,0 +1,31 @@
+{
+  "experiment_id": "BBC1-ESM2-ZS-001",
+  "timestamp_utc": "2026-12-12T13:34:32.633746+00:00",
+  "dataset": "ProteinGym BBC1_YEAST_Tsuboyama_2023_1TG0",
+  "dataset_file": "data/proteingym/processed/bbc1_splits/test.csv",
+  "split": "frozen position-grouped test split, seed 42",
+  "n_test": 168,
+  "checkpoint": "facebook/esm2_t6_8M_UR50D",
+  "requested_revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "model_metadata": {
+    "name": "esm2-8M",
+    "checkpoint": "facebook/esm2_t6_8M_UR50D",
+    "requested_revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+    "resolved_revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+    "device": "mps",
+    "precision": "torch.float32",
+    "embedding_dim": 320,
+    "pooling": "mean",
+    "representation": "last_hidden_state",
+    "zero_shot_method": "wild_type_marginals",
+    "zero_shot_description": "Unmasked wild-type logits; sum of mutant-versus-wild-type log-probability differences at substituted positions.",
+    "tokenizer": "EsmTokenizer",
+    "torch_version": "2.15.0",
+    "transformers_version": "5.27.1",
+    "cache_size": 128
+  },
+  "python_version": "3.11.18",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "scoring_target": "DMS_score",
+  "interpretation": "Unmasked wild-type marginal scores estimate model-assigned sequence plausibility, not measured protein stability."
+}

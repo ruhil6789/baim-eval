@@ -1,0 +1,32 @@
+{
+  "experiment_id": "BBC1-CLASSICAL-TEST-001",
+  "timestamp_utc": "2026-12-12T13:36:05.354721+00:00",
+  "dataset": "ProteinGym BBC1_YEAST_Tsuboyama_2023_1TG0",
+  "train_split": "frozen position-grouped training split, seed 42",
+  "test_split": "frozen position-grouped test split, seed 42",
+  "n_train": 745,
+  "n_test": 168,
+  "target": "DMS_score",
+  "features": [
+    "substitution identity",
+    "delta hydrophobicity",
+    "delta charge",
+    "delta volume",
+    "wild-type residue properties",
+    "alternative residue properties"
+  ],
+  "residue_position_included": false,
+  "vectorizer": "DictVectorizer fitted on training data only",
+  "models": {
+    "ridge": {
+      "alpha": 10.0
+    },
+    "random_forest": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 3,
+      "random_state": 42
+    }
+  },
+  "test_labels_used_for_training_or_tuning": false
+}

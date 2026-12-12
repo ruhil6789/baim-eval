@@ -1,4 +1,4 @@
-# BAIM-Eval (AI-drafted starter, rewrite as you go)
+# BAIM-Eval 
 
 Benign proxy harness for measuring how much an LLM gains from a protein
 language model (PLM), data and compute. Uses a synthetic task now; swap in
